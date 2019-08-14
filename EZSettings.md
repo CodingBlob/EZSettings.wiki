@@ -1,7 +1,7 @@
 # EZ settings is an android library providing easy settings handling via annotations.
 
 ## How to use
-1. Create a class inerhiting SettingsBase:
+1. Create a class inheriting SettingsBase:
 2. Annotate class members with @Preference annotation:
   `@Preference(key = "IntDefaultValue", type = SettingsType.Integer, defaultValue = "20")`
 		`private int    intDefaultValue;`
